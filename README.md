@@ -14,16 +14,6 @@ Databases & Tools: MySQL, Git, GitHub, VS Code
 
 Interests: Web Development, Data Analytics, Object-Oriented Programming, Cloud & AI
 
-🚀 Projects
-
-Internship Management System – Full-stack web app (Node.js, MySQL, Express, JavaScript) for internships CRUD, authentication & dynamic dashboards
-
-E-Health Tracking App – Mobile app concept (React Native) to track caffeine/junk food intake, visualize trends, and suggest healthier alternatives
-
-Library Management System – C++ console app with OOP (inheritance, polymorphism) for managing books and transactions
-
-Portfolio Website – Responsive HTML/CSS website to showcase academic and personal projects
-
 🌐 Connect with me
 
 📧 Email: gulabanipalak31@gmail.com
